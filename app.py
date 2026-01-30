@@ -46,7 +46,7 @@ UBICACIONES = {
     "Áncash": {"Huaraz": {"lat": -9.5278, "lon": -77.5278}, "Chimbote": {"lat": -9.0853, "lon": -78.5783}, "Caraz": {"lat": -9.0483, "lon": -77.8108}, "Huari": {"lat": -9.3333, "lon": -77.1667}, "Casma": {"lat": -9.4714, "lon": -78.3047}},
     "Apurímac (Completo)": {
         "Abancay": {"lat": -13.6339, "lon": -72.8814}, "Andahuaylas": {"lat": -13.6556, "lon": -73.3881}, 
-        "Antabamba": {"lat": -14.3667, "lon": -72.8833}, "Aymaraes(Chalhuanca)": {"lat": -14.2954, "lon": -73.2443}, "Aymaraes(Chapimarca)": {"lat": -13.9942, "lon": -73.1722}, 
+        "Antabamba": {"lat": -14.3667, "lon": -72.8833}, "Aymaraes(Chalhuanca)": {"lat": -14.2954, "lon": -73.2443}, "Aymaraes(Santa Rosa)": {"lat": -13.9942, "lon": -73.1722}, 
         "Cotabambas": {"lat": -13.9317, "lon": -72.1761}, "Chincheros": {"lat": -13.5181, "lon": -73.7225}, 
         "Grau": {"lat": -14.1033, "lon": -72.7056}
     },
